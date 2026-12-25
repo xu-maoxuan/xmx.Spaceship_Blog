@@ -8,6 +8,8 @@
       
       
       
+        <link rel="canonical" href="https://xu-maoxuan.github.io/xmx.Spaceship_Blog/Notes/Quant/2024/10/24/%E6%B2%AA%E6%B7%B1%E8%82%A1%E7%A5%A8%E9%AB%98%E9%A2%91%E7%B3%BB%E5%88%97%E4%BA%8C%E9%80%90%E7%AC%94%E6%95%B0%E6%8D%AE%E5%AD%97%E6%AE%B5/">
+      
       
         <link rel="prev" href="../%E6%B2%AA%E6%B7%B1%E8%82%A1%E7%A5%A8%E9%AB%98%E9%A2%91%E7%B3%BB%E5%88%97%E4%B8%89%E9%80%90%E7%AC%94%E6%95%B0%E6%8D%AE%E9%87%8D%E5%BB%BA%E4%B8%8E%E7%BB%86%E8%8A%82/">
       
@@ -35,15 +37,11 @@
     
     
       
-        
-        
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
-        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
-      
     
     
-      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.7/katex.min.css">
+      <link rel="stylesheet" href="../../../../../../assets/katex/katex.min.css">
+    
+      <link rel="stylesheet" href="../../../../../../stylesheets/notes.css">
     
     <script>__md_scope=new URL("../../../../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -74,1233 +72,103 @@
     </div>
     
     
-      
-
-<header class="md-header" data-md-component="header">
-  <nav class="md-header__inner md-grid" aria-label="页眉">
-    <a href="../../../../../.." title="xmx.Spaceship" class="md-header__button md-logo" aria-label="xmx.Spaceship" data-md-component="logo">
-      
-  
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54Z"/></svg>
-
-    </a>
-    <label class="md-header__button md-icon" for="__drawer">
-      
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2Z"/></svg>
-    </label>
-    <div class="md-header__title" data-md-component="header-title">
-      <div class="md-header__ellipsis">
-        <div class="md-header__topic">
-          <span class="md-ellipsis">
-            xmx.Spaceship
-          </span>
-        </div>
-        <div class="md-header__topic" data-md-component="header-topic">
-          <span class="md-ellipsis">
-            
-              沪深股票高频系列(二)——逐笔数据字段
-            
-          </span>
-        </div>
-      </div>
-    </div>
-    
-    
-      <script>var media,input,key,value,palette=__md_get("__palette");if(palette&&palette.color){"(prefers-color-scheme)"===palette.color.media&&(media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']"),palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent"));for([key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
-    
-    
-    
-      <label class="md-header__button md-icon" for="__search">
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"/></svg>
-      </label>
-      <div class="md-search" data-md-component="search" role="dialog">
-  <label class="md-search__overlay" for="__search"></label>
-  <div class="md-search__inner" role="search">
-    <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
-      <label class="md-search__icon md-icon" for="__search">
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"/></svg>
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12Z"/></svg>
-      </label>
-      <nav class="md-search__options" aria-label="查找">
-        
-        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
-          
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41Z"/></svg>
-        </button>
-      </nav>
-      
-    </form>
-    <div class="md-search__output">
-      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
-        <div class="md-search-result" data-md-component="search-result">
-          <div class="md-search-result__meta">
-            正在初始化搜索引擎
-          </div>
-          <ol class="md-search-result__list" role="presentation"></ol>
-        </div>
-      </div>
-    </div>
+<header class="masthead md-header" data-md-component="header">
+  <div class="topline">
+    <a href="../../../../../.." class="spaceship"><i aria-hidden="true"></i>xmx.Spaceship</a>
+    <nav><a href="../../../../../..">首页</a><a href="../../../../../" aria-current="page">Docs</a><a href="../../../../../../Life/">生活</a>
+    <button id="mode" aria-label="切换阅读主题"></button></nav>
   </div>
-</div>
-    
-    
-  </nav>
-  
 </header>
-    
+<script>
+  try { if(localStorage.getItem('doc-pref')==='night') document.body.dataset.mdColorScheme='slate' } catch {}
+</script>
+
     <div class="md-container" data-md-component="container">
       
-      
-        
-          
-            
-<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
-  <div class="md-grid">
-    <ul class="md-tabs__list">
-      
-        
-  
-  
-  
-    <li class="md-tabs__item">
-      <a href="../../../../../.." class="md-tabs__link">
-        
-  
-    
-  
-  主页
-
-      </a>
-    </li>
-  
-
-      
-        
-  
-  
-  
-    <li class="md-tabs__item">
-      <a href="../../../../../../about_me/" class="md-tabs__link">
-        
-  
-    
-  
-  关于我
-
-      </a>
-    </li>
-  
-
-      
-        
-  
-  
-    
-  
-  
-    
-    
-      
-  
-  
-    
-  
-  
-    
-    
-      <li class="md-tabs__item md-tabs__item--active">
-        <a href="../../../../" class="md-tabs__link">
-          
-  
-  学习笔记
-
-        </a>
-      </li>
-    
-  
-
-    
-  
-
-      
-        
-  
-  
-  
-    
-    
-      
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../../../../../Math/problems/" class="md-tabs__link">
-          
-  
-  数理基础
-
-        </a>
-      </li>
-    
-  
-
-    
-  
-
-      
-    </ul>
-  </div>
-</nav>
-          
-        
       
       <main class="md-main" data-md-component="main">
         <div class="md-main__inner md-grid">
           
-            
-              
-                
-              
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
-                <div class="md-sidebar__scrollwrap">
-                  <div class="md-sidebar__inner">
-                    
-
-
+<div id="rail" data-index="../../../../../../search/search_index.json">
+  <input type="search" aria-label="搜索笔记" placeholder="搜索笔记…　　　　 /" id="query">
+  <div id="results">
   
-
-
-<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
-  <label class="md-nav__title" for="__drawer">
-    <a href="../../../../../.." title="xmx.Spaceship" class="md-nav__button md-logo" aria-label="xmx.Spaceship" data-md-component="logo">
-      
-  
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54Z"/></svg>
-
-    </a>
-    xmx.Spaceship
-  </label>
-  
-  <ul class="md-nav__list" data-md-scrollfix>
-    
-      
-      
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../../.." class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    主页
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../../../about_me/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    关于我
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-    
-      
-      
-  
-  
-    
-  
-  
-  
-    
-    
-    
-      
-        
-        
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
-        
-          
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
-            
-  
-  <span class="md-ellipsis">
-    学习笔记
-  </span>
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            学习笔记
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-    
-  
-  
-  
-    
-    
-    
-      
-      
-        
-          
-          
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1" checked>
-        
-          
-          <label class="md-nav__link" for="__nav_3_1" id="__nav_3_1_label" tabindex="">
-            
-  
-  <span class="md-ellipsis">
-    Quant
-  </span>
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_1_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_3_1">
-            <span class="md-nav__icon md-icon"></span>
-            Quant
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-    
-  
-  
-    
-  
-  
-    <li class="md-nav__item md-nav__item--active">
-      <a href="../../../../" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    所有文章
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../tags/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    标签
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1_3" >
-        
-          
-          <label class="md-nav__link" for="__nav_3_1_3" id="__nav_3_1_3_label" tabindex="0">
-            
-  
-  <span class="md-ellipsis">
-    归档
-  </span>
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_1_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_1_3">
-            <span class="md-nav__icon md-icon"></span>
-            归档
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-    
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../archive/2026/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    2026
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-    
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../archive/2025/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    2025
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-    
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../archive/2024/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    2024
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-      
-      
-        
-          
-          
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
-        
-          
-          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="">
-            
-  
-  <span class="md-ellipsis">
-    Python
-  </span>
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_2">
-            <span class="md-nav__icon md-icon"></span>
-            Python
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-    
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../../Python/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    所有文章
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../../Python/tags/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    标签
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
+    <div class="group"><b>Quant</b>
     
+      <a href="../../../../2026/02/23/event-study-1did%E5%AD%A6%E4%B9%A0/" >Event Study-1：DID学习</a>
     
-      
-      
-        
-      
+      <a href="../../../../2026/02/22/inter-trade-durations%E4%B8%AD%E7%9A%84%E4%BF%A1%E6%81%AF-1/" >Inter-trade durations中的信息-1</a>
     
+      <a href="../../../../2026/02/12/vpin-informed-traders-and-flow-toxicity/" >VPIN, Informed traders and Flow toxicity</a>
     
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2_3" >
-        
-          
-          <label class="md-nav__link" for="__nav_3_2_3" id="__nav_3_2_3_label" tabindex="0">
-            
-  
-  <span class="md-ellipsis">
-    归档
-  </span>
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_2_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_2_3">
-            <span class="md-nav__icon md-icon"></span>
-            归档
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-    
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../../Python/archive/2024/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    2024
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-      
-      
-        
-          
-          
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
-        
-          
-          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="">
-            
-  
-  <span class="md-ellipsis">
-    ML&DL
-  </span>
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_3">
-            <span class="md-nav__icon md-icon"></span>
-            ML&DL
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-    
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../../ML%26DL/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    所有文章
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../../ML%26DL/tags/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    标签
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3_3" >
-        
-          
-          <label class="md-nav__link" for="__nav_3_3_3" id="__nav_3_3_3_label" tabindex="0">
-            
-  
-  <span class="md-ellipsis">
-    归档
-  </span>
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_3_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_3_3">
-            <span class="md-nav__icon md-icon"></span>
-            归档
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-    
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../../ML%26DL/archive/2024/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    2024
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
-        
-          
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
-            
-  
-  <span class="md-ellipsis">
-    数理基础
-  </span>
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
-            <span class="md-nav__icon md-icon"></span>
-            数理基础
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_1" >
-        
-          
-          <label class="md-nav__link" for="__nav_4_1" id="__nav_4_1_label" tabindex="0">
-            
-  
-  <span class="md-ellipsis">
-    刷题
-  </span>
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_1_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_1">
-            <span class="md-nav__icon md-icon"></span>
-            刷题
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-    
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../../../Math/problems/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    所有文章
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../../../Math/problems/tags/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    标签
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
+      <a href="../../../../2026/02/08/multitest-and-p-hacking-in-backtesting/" >Multitest and p-hacking in Backtesting</a>
     
+      <a href="../../../../2025/12/25/quality-minus-junk/" >Quality minus Junk</a>
     
-      
-      
-        
-      
+      <a href="../%E6%B2%AA%E6%B7%B1%E8%82%A1%E7%A5%A8%E9%AB%98%E9%A2%91%E7%B3%BB%E5%88%97%E4%B8%80level-2%E8%A1%8C%E6%83%85%E6%95%B0%E6%8D%AE/" >沪深股票高频系列(一)——Level-2行情数据</a>
     
+      <a href="./" aria-current="page">沪深股票高频系列(二)——逐笔数据字段</a>
     
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_1_3" >
-        
-          
-          <label class="md-nav__link" for="__nav_4_1_3" id="__nav_4_1_3_label" tabindex="0">
-            
-  
-  <span class="md-ellipsis">
-    归档
-  </span>
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_4_1_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_1_3">
-            <span class="md-nav__icon md-icon"></span>
-            归档
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
+      <a href="../%E6%B2%AA%E6%B7%B1%E8%82%A1%E7%A5%A8%E9%AB%98%E9%A2%91%E7%B3%BB%E5%88%97%E4%B8%89%E9%80%90%E7%AC%94%E6%95%B0%E6%8D%AE%E9%87%8D%E5%BB%BA%E4%B8%8E%E7%BB%86%E8%8A%82/" >沪深股票高频系列(三)——逐笔数据重建与细节</a>
     
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../../../Math/problems/archive/2026/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    2026
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
+      <a href="../%E6%B2%AA%E6%B7%B1%E8%82%A1%E7%A5%A8%E9%AB%98%E9%A2%91%E7%B3%BB%E5%88%97%E5%9B%9B%E9%9B%86%E5%90%88%E7%AB%9E%E4%BB%B7%E4%B8%8E%E7%9B%98%E5%90%8E%E5%AE%9A%E4%BB%B7%E4%BA%A4%E6%98%93/" >沪深股票高频系列(四)——集合竞价与盘后定价交易</a>
     
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../../../Math/problems/archive/2024/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    2024
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
+      <a href="../../../09/09/%E5%9B%A0%E5%AD%90%E7%BB%84%E5%90%88%E4%B8%AD%E7%9A%84%E6%B7%B7%E5%90%88%E6%B3%95%E5%92%8C%E6%95%B4%E5%90%88%E6%B3%95/" >因子组合中的“混合法”和“整合法”</a>
     
-  </ul>
-</nav>
-                  </div>
-                </div>
-              </div>
-            
-            
-              
-                
-              
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
-                <div class="md-sidebar__scrollwrap">
-                  <div class="md-sidebar__inner">
-                    
-
-<nav class="md-nav md-nav--secondary" aria-label="目录">
-  
-  
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      目录
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      逐笔委托
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
-    <span class="md-ellipsis">
-      逐笔成交
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
-                  </div>
-                </div>
-              </div>
-            
-          
-          
-  <div class="md-content md-content--post" data-md-component="content">
-    <div class="md-sidebar md-sidebar--post" data-md-component="sidebar" data-md-type="navigation">
-      <div class="md-sidebar__scrollwrap">
-        <div class="md-sidebar__inner md-post">
-          <nav class="md-nav md-nav--primary">
-            <div class="md-post__back">
-              <div class="md-nav__title md-nav__container">
-                <a href="../../../../" class="md-nav__link">
-                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12Z"/></svg>
-                  <span class="md-ellipsis">
-                    回到主页
-                  </span>
-                </a>
-              </div>
-            </div>
-            
-            <ul class="md-post__meta md-nav__list">
-              <li class="md-nav__item md-nav__item--section">
-                <div class="md-post__title">
-                  <span class="md-ellipsis">
-                    元数据
-                  </span>
-                </div>
-                <nav class="md-nav">
-                  <ul class="md-nav__list">
-                    <li class="md-nav__item">
-                      <div class="md-nav__link">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 19H5V8h14m-3-7v2H8V1H6v2H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2h-1V1m-1 11h-5v5h5v-5Z"/></svg>
-                        <time datetime="2024-10-24 00:00:00" class="md-ellipsis">2024年10月24日</time>
-                      </div>
-                    </li>
-                    
-                    
-                    
-                      
-                      <li class="md-nav__item">
-                        <div class="md-nav__link">
-                          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 20a8 8 0 0 0 8-8 8 8 0 0 0-8-8 8 8 0 0 0-8 8 8 8 0 0 0 8 8m0-18a10 10 0 0 1 10 10 10 10 0 0 1-10 10C6.47 22 2 17.5 2 12A10 10 0 0 1 12 2m.5 5v5.25l4.5 2.67-.75 1.23L11 13V7h1.5Z"/></svg>
-                          <span class="md-ellipsis">
-                            
-                              需要 1 分钟阅读时间
-                            
-                          </span>
-                        </div>
-                      </li>
-                    
-                  </ul>
-                </nav>
-              </li>
-            </ul>
-          </nav>
-          
-        </div>
-      </div>
+      <a href="../../../08/06/%E7%AE%97%E6%B3%95%E4%BA%A4%E6%98%93%E5%85%A5%E9%97%A8/" >算法交易入门</a>
     </div>
-    <article class="md-content__inner md-typeset">
-      
-        
   
+    <div class="group"><b>Python</b>
+    
+      <a href="../../../../../Python/2024/10/28/python%E4%B8%AD%E6%95%B4%E6%95%B0%E7%9A%84%E5%AD%98%E5%82%A8/" >Python中整数的存储</a>
+    
+      <a href="../../../../../Python/2024/10/26/%E5%A4%9A%E7%BA%BF%E7%A8%8B%E5%A4%9A%E8%BF%9B%E7%A8%8Bgil/" >多线程、多进程、GIL</a>
+    
+      <a href="../../../../../Python/2024/10/25/dict%E4%B8%8E%E5%85%B6%E5%BA%95%E5%B1%82%E5%8E%9F%E7%90%86/" >Dict与其底层原理</a>
+    
+      <a href="../../../../../Python/2024/10/25/list--tuple/" >List &amp; Tuple</a>
+    
+      <a href="../../../../../Python/2024/10/24/%E6%B5%85%E6%8B%B7%E8%B4%9D%E5%92%8C%E6%B7%B1%E6%8B%B7%E8%B4%9D%E5%8F%AF%E5%8F%98%E5%AF%B9%E8%B1%A1%E5%92%8C%E4%B8%8D%E5%8F%AF%E5%8F%98%E5%AF%B9%E8%B1%A1/" >浅拷贝和深拷贝、可变对象和不可变对象</a>
+    
+      <a href="../../../../../Python/2024/08/10/%E5%9C%A8notebook%E4%B8%AD%E4%BD%BF%E7%94%A8autoreload%E9%81%BF%E5%85%8D%E6%A8%A1%E5%9D%97%E7%9A%84%E9%87%8D%E5%A4%8D%E5%AF%BC%E5%85%A5/" >在notebook中使用autoreload避免模块的重复导入</a>
+    
+      <a href="../../../../../Python/2024/07/10/vscode-%E8%AE%BE%E7%BD%AE%E5%86%85%E5%AE%B9/" >vscode 设置内容</a>
+    </div>
   
+    <div class="group"><b>ML & DL</b>
+    
+      <a href="../../../../../ML%26DL/2024/10/07/%E6%A0%91%E6%A8%A1%E5%9E%8B%E6%95%B4%E7%90%86/" >树模型整理</a>
+    
+      <a href="../../../../../ML%26DL/2024/09/06/%E8%B0%83%E5%8F%82%E6%8F%90%E5%8D%87%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%A1%A8%E7%8E%B0_tuning-tricks/" >调参提升深度学习表现_tuning tricks</a>
+    </div>
+  
+    <div class="group"><b>数理基础</b>
+    
+      <a href="../../../../../../Math/problems/2026/02/15/%E7%AC%94%E8%AE%B0ols%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92/" >[笔记]OLS线性回归</a>
+    
+      <a href="../../../../../../Math/problems/2024/10/01/%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92%E7%9F%A5%E8%AF%86%E4%B8%8E%E9%97%AE%E9%A2%98%E6%95%B4%E7%90%86/" >线性回归知识与问题整理</a>
+    
+      <a href="../../../../../../Math/problems/2024/09/13/%E7%A1%AC%E5%B8%81%E8%BF%9E%E7%BB%AD100%E6%AC%A1%E9%83%BD%E6%98%AF%E6%AD%A3%E9%9D%A2/" >硬币连续100次都是正面</a>
+    </div>
+  
+    <div class="group"><b>AI & Agents</b>
+    
+      <a href="../../../../../../agents_notes/" >AI &amp; Agents</a>
+    </div>
+  
+  </div>
+</div>
 
-<nav class="md-tags" >
-  
+          
+<div class="md-content" data-md-component="content">
+  <article class="md-content__inner md-typeset" id="reading">
     
+    <div class="trail"><button id="browse" aria-expanded="false">☰ 目录</button>
+    <a href="../../../../../">← 文章列表</a>
+    　/　Quant　 2024.10.24
+    </div>
     
-    
-      <span class="md-tag">高频交易</span>
-    
-  
-    
-    
-    
-      <span class="md-tag">股票</span>
-    
-  
-    
-    
-    
-      <span class="md-tag">A股</span>
-    
-  
-</nav>
-
-
-
-<div id="mkdocs-encrypted-content" style="display:none">uIwZmWXyc+zTmhWtTrSYAg==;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</div>
+    <div id="mkdocs-encrypted-content" style="display:none">oigkiZBeovS2iEb3FTds4Q==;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</div>
 <div id="mkdocs-decrypted-content">
     <form id="mkdocs-decrypt-form" class="md-content__inner md-typeset">
         <h1>This content is protected with AES encryption. </h1>
@@ -1314,9 +182,9 @@
 
 <script type="text/javascript">
 var encryptcontent_id = "encryptcontent_1";
-var encryptcontent_path = "Notes/Quant/2024/10/24/%E6%B2%AA%E6%B7%B1%E8%82%A1%E7%A5%A8%E9%AB%98%E9%A2%91%E7%B3%BB%E5%88%97%E4%BA%8C%E9%80%90%E7%AC%94%E6%95%B0%E6%8D%AE%E5%AD%97%E6%AE%B5/";
+var encryptcontent_path = "xmx.Spaceship_Blog/Notes/Quant/2024/10/24/%E6%B2%AA%E6%B7%B1%E8%82%A1%E7%A5%A8%E9%AB%98%E9%A2%91%E7%B3%BB%E5%88%97%E4%BA%8C%E9%80%90%E7%AC%94%E6%95%B0%E6%8D%AE%E5%AD%97%E6%AE%B5/";
 var decryption_failure_message = "Invalid password.";
-var encryptcontent_keystore = ["wGbSy8T2cNaLyyWSa26L+g==;XFOYPZcGkb3F6ZoXD4t4HP4Wmz1JgN9zmyvVfAQ3ag7n5eiTKhEyopufwNC5q5ov7iKSk0WLfkfCubmCt3yLMfUqqFj81vN4Q1yuX5AgoAsy/VVdsDO18lq32zIFfuv0;ngOOmcRZ6+ZudH2hMaqGOQ==;CgQblGLKpKMbrDVn4Lbm/ZEAeH2yq0M9lvbReMq/zpA="];
+var encryptcontent_keystore = ["axCDh3sUR/OCCd5gJ5T5Aw==;7bJZnakXFc/GQ4AKyfptC9IJwoitHGz0tZvv9ljpYJjzCLOfDSUZ6okfcMJ1+1tHR3odJjteG3bKUbclQ/BjcS1+ZXi8jYS3Ldcap83lXF1sA0C6ZU9IApNF2K0vodli;ngOOmcRZ6+ZudH2hMaqGOQ==;CgQblGLKpKMbrDVn4Lbm/ZEAeH2yq0M9lvbReMq/zpA="];
 var encryptcontent_obfuscate = 0;
 
 </script>
@@ -1328,26 +196,17 @@ var encryptcontent_obfuscate = 0;
 <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/crypto-js/4.2.0/pbkdf2.js"></script>
 <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/crypto-js/4.2.0/aes.js"></script>
 <script type="text/javascript" src="../../../../../../assets/javascripts/decrypt-contents.js" defer></script>
+    
+    <a class="tag" href="../../../../../?tag=%E9%AB%98%E9%A2%91%E4%BA%A4%E6%98%93"># 高频交易</a>
+    
+    <a class="tag" href="../../../../../?tag=%E8%82%A1%E7%A5%A8"># 股票</a>
+    
+    <a class="tag" href="../../../../../?tag=A%E8%82%A1"># A股</a>
+    
+    
+  </article>
+</div>
 
-
-
-
-
-
-
-  
-  
-
-
-
-
-  
-
-
-
-      
-    </article>
-  </div>
 
           
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
@@ -1355,55 +214,22 @@ var encryptcontent_obfuscate = 0;
         
       </main>
       
-        <footer class="md-footer">
-  
-  <div class="md-footer-meta md-typeset">
-    <div class="md-footer-meta__inner md-grid">
-      <div class="md-copyright">
-  
-  
-    Made with
-    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
-      Material for MkDocs
-    </a>
-  
-</div>
-      
-        <div class="md-social">
-  
-    
-    
-    
-    
-      
-      
-    
-    <a href="https://github.com/xu-maoxuan" target="_blank" rel="noopener" title="github.com" class="md-social__link">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 512"><!--! Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M186.1 328.7c0 20.9-10.9 55.1-36.7 55.1s-36.7-34.2-36.7-55.1 10.9-55.1 36.7-55.1 36.7 34.2 36.7 55.1zM480 278.2c0 31.9-3.2 65.7-17.5 95-37.9 76.6-142.1 74.8-216.7 74.8-75.8 0-186.2 2.7-225.6-74.8-14.6-29-20.2-63.1-20.2-95 0-41.9 13.9-81.5 41.5-113.6-5.2-15.8-7.7-32.4-7.7-48.8 0-21.5 4.9-32.3 14.6-51.8 45.3 0 74.3 9 108.8 36 29-6.9 58.8-10 88.7-10 27 0 54.2 2.9 80.4 9.2 34-26.7 63-35.2 107.8-35.2 9.8 19.5 14.6 30.3 14.6 51.8 0 16.4-2.6 32.7-7.7 48.2 27.5 32.4 39 72.3 39 114.2zm-64.3 50.5c0-43.9-26.7-82.6-73.5-82.6-18.9 0-37 3.4-56 6-14.9 2.3-29.8 3.2-45.1 3.2-15.2 0-30.1-.9-45.1-3.2-18.7-2.6-37-6-56-6-46.8 0-73.5 38.7-73.5 82.6 0 87.8 80.4 101.3 150.4 101.3h48.2c70.3 0 150.6-13.4 150.6-101.3zm-82.6-55.1c-25.8 0-36.7 34.2-36.7 55.1s10.9 55.1 36.7 55.1 36.7-34.2 36.7-55.1-10.9-55.1-36.7-55.1z"/></svg>
-    </a>
-  
-</div>
-      
-    </div>
-  </div>
-</footer>
-      
     </div>
     <div class="md-dialog" data-md-component="dialog">
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
     
-    <script id="__config" type="application/json">{"base": "../../../../../..", "features": ["navigation.tabs", "navigation.sections"], "search": "../../../../../../assets/javascripts/workers/search.b8dbb3d2.min.js", "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}}</script>
+    <script id="__config" type="application/json">{"base": "../../../../../..", "features": ["content.code.copy", "navigation.sections"], "search": "../../../../../../assets/javascripts/workers/search.b8dbb3d2.min.js", "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}}</script>
     
     
       <script src="../../../../../../assets/javascripts/bundle.fe8b6f2b.min.js"></script>
       
+        <script src="../../../../../../assets/katex/katex.min.js"></script>
+      
         <script src="../../../../../../javascripts/katex.js"></script>
       
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.7/katex.min.js"></script>
-      
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.7/contrib/auto-render.min.js"></script>
+        <script src="../../../../../../javascripts/notes.js"></script>
       
     
   </body>

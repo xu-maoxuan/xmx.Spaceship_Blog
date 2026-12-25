@@ -1,10 +1,17 @@
-document$.subscribe(({ body }) => { 
-  renderMathInElement(body, {
-    delimiters: [
-      { left: "$$",  right: "$$",  display: true },
-      { left: "$",   right: "$",   display: false },
-      { left: "\\(", right: "\\)", display: false },
-      { left: "\\[", right: "\\]", display: true }
-    ],
-  })
-})
+function typeset(root) {
+  root.querySelectorAll(".arithmatex:not([data-rendered])").forEach((el) => {
+    const src = el.textContent.trim();
+    el.dataset.rendered = "true";
+    katex.render(src.slice(2, -2), el, {
+      displayMode: el.tagName === "DIV",
+      throwOnError: false,
+      strict: "ignore",
+    });
+  });
+}
+typeset(document);
+const unlocked = document.getElementById("mkdocs-decrypted-content");
+if (unlocked)
+  new MutationObserver(() => typeset(unlocked)).observe(unlocked, {
+    childList: true,
+  });
